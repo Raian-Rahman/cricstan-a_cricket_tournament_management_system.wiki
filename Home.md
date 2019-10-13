@@ -1,0 +1,1 @@
+Welcome to the cricstan-a_cricket_tournament_management_system wiki!
